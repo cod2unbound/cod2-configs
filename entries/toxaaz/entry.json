@@ -11,7 +11,7 @@
   "player": "toxaaz",
   "provenance": {
     "attribution": "uploaded",
-    "changes": "383 of 622 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files.",
+    "changes": "382 of 622 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files. 1 key keeps only its main action.",
     "publishedBy": "gamingcfg.com",
     "retrievedAt": "2026-10-06"
   },
