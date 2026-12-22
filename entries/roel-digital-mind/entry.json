@@ -11,7 +11,7 @@
   "player": "Roel",
   "provenance": {
     "attribution": "uploaded",
-    "changes": "273 of 478 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, timed key macros, settings of other games, settings the game protects and lines the game can’t read.",
+    "changes": "269 of 478 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects and lines the game can’t read. 4 keys keep only their main action.",
     "publishedBy": "cfgfactory.com",
     "retrievedAt": "2026-12-22"
   },

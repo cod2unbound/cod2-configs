@@ -11,7 +11,7 @@
   "player": "tHOMAS",
   "provenance": {
     "attribution": "uploaded",
-    "changes": "122 of 328 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files, lines that close the game and lines the game can’t read.",
+    "changes": "121 of 328 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files, lines that close the game and lines the game can’t read. 1 key keeps only its main action.",
     "publishedBy": "cfgfactory.com",
     "retrievedAt": "2026-12-22"
   },

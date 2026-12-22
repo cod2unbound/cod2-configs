@@ -1,0 +1,23 @@
+{
+  "credit": "WeeDpro",
+  "era": "2013 · Original 1.3",
+  "facts": {
+    "frameCap": "125",
+    "resolution": "800x600",
+    "sensitivity": "4"
+  },
+  "feel": "Full textures, bright picture, 125 fps cap",
+  "platform": "windows",
+  "player": "WeeDpro",
+  "provenance": {
+    "attribution": "self-published",
+    "changes": "108 of 320 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files, server addresses and lines that close the game. 3 keys keep only their main action.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/516010705b481.html",
+  "story": "Published on CFGFactory by the player in 2013. The year is the upload date. The read-me that came with it gives the mouse as 800 DPI.",
+  "styleTags": [
+    "Modern"
+  ]
+}

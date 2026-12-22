@@ -11,7 +11,7 @@
   "player": "TEE",
   "provenance": {
     "attribution": "uploaded",
-    "changes": "92 of 299 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+    "changes": "90 of 299 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 2 keys keep only their main action.",
     "publishedBy": "cfgfactory.com",
     "retrievedAt": "2026-12-22"
   },

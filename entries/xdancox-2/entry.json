@@ -1,0 +1,23 @@
+{
+  "credit": "xDancox",
+  "era": "2012 · Original 1.3",
+  "facts": {
+    "frameCap": "125",
+    "resolution": "1024x768",
+    "sensitivity": "1.5"
+  },
+  "feel": "Full textures, standard brightness, 125 fps cap",
+  "platform": "windows",
+  "player": "xDancox",
+  "provenance": {
+    "attribution": "self-published",
+    "changes": "306 of 511 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games, settings the game protects and lines the game can’t read. 1 key keeps only its main action.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/4ff61275701ee.html",
+  "story": "Published on CFGFactory by the player in 2012. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}

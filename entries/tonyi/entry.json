@@ -1,0 +1,23 @@
+{
+  "credit": "TONYi",
+  "era": "2016 · Original 1.3",
+  "facts": {
+    "frameCap": "250",
+    "resolution": "800x600",
+    "sensitivity": "1.2"
+  },
+  "feel": "Flat textures, bright picture, 250 fps cap",
+  "platform": "windows",
+  "player": "TONYi",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "267 of 475 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read. 1 key keeps only its main action.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/573232f24eb60.html",
+  "story": "Uploaded to CFGFactory as TONYi’s config in 2016. The year is the one the upload gives in its title, file name or text. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}

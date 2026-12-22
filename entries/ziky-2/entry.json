@@ -1,0 +1,23 @@
+{
+  "credit": "ZiKY",
+  "era": "2012 · Original 1.3",
+  "facts": {
+    "frameCap": "250",
+    "resolution": "1280x1024",
+    "sensitivity": "1"
+  },
+  "feel": "Full textures, bright picture, 250 fps cap",
+  "platform": "windows",
+  "player": "ZiKY",
+  "provenance": {
+    "attribution": "self-published",
+    "changes": "100 of 312 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects and lines that close the game. 2 keys keep only their main action.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/5050f40926a3d.html",
+  "story": "Published on CFGFactory by the player in 2012. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}

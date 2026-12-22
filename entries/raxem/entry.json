@@ -1,0 +1,23 @@
+{
+  "credit": "raxem",
+  "era": "2011 · Original 1.3",
+  "facts": {
+    "frameCap": "222",
+    "resolution": "1280x720",
+    "sensitivity": "2.5"
+  },
+  "feel": "Flat textures, bright picture, 222 fps cap",
+  "platform": "windows",
+  "player": "raxem",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "233 of 478 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 6 keys keep only their main action.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/4e8713cc5cef3.html",
+  "story": "Uploaded to CFGFactory as raxem’s config in 2011. The year is the one the upload gives in its title, file name or text. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}

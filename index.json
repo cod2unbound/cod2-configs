@@ -168,7 +168,7 @@
       "team": "N3U"
     },
     {
-      "byteCount": 5406,
+      "byteCount": 5433,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/bambi/config.cfg",
       "credit": "BAMBi",
       "era": "2015 · Original 1.3",
@@ -183,11 +183,11 @@
       "player": "BAMBi",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "96 of 308 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+        "changes": "95 of 308 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "e531d2230a15889d323765384990f79592c94217e9c0951ca1d1414e00ee289e",
+      "sha256": "43be5b976c7258397dd2da052e5f59604a6db1c1f0440ac093b26f4e88d6b991",
       "sourceURL": "https://cfgfactory.com/skins/show/550e9ef7c9126.html",
       "story": "Uploaded to CFGFactory as BAMBi’s config in 2015. The year is the one the upload gives in its title, file name or text. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "byteCount": 5310,
+      "byteCount": 5364,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/dannyboydnk/config.cfg",
       "credit": "dannyboydNK",
       "era": "2026 · CoD2x",
@@ -603,11 +603,11 @@
       "player": "dannyboydNK",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "93 of 303 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+        "changes": "90 of 303 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 3 keys keep only their main action.",
         "publishedBy": "gamingcfg.com",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "31689a90398e0a50428b4edcd5eb7a473be6932a0cc11f57cb1426c78506c2b3",
+      "sha256": "19d371c880a2136804b1e4c3c742a64ced33de974f921ec3cf60249c71471143",
       "sourceURL": "https://www.gamingcfg.com/config/dannyboydNK",
       "story": "Uploaded to gamingcfg.com under this name in 2026. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -616,7 +616,7 @@
       ]
     },
     {
-      "byteCount": 5566,
+      "byteCount": 5584,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/daviz-esuba/config.cfg",
       "credit": "daviz",
       "era": "Classic era, around 2005 to 2008",
@@ -631,11 +631,11 @@
       "player": "daviz",
       "provenance": {
         "attribution": "listed",
-        "changes": "311 of 526 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects, scripts that need other files and lines that close the game.",
+        "changes": "310 of 526 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects, scripts that need other files and lines that close the game. 1 key keeps only its main action.",
         "publishedBy": "configs.eu",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "6bdd18d9543521622c443cd0f5c59228769d67ad0d5ec9611291c46390385695",
+      "sha256": "9625087be37ba02d4091cb1eeeeb3e1f5eef05cbad028e1bdefc593e3e6889ef",
       "sourceURL": "https://configs.eu/games/callofduty2/daviz-cfg/",
       "story": "configs.eu lists this file under eSuba. The hardware it names suggests 2005 to 2008; the page gives no date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -730,7 +730,7 @@
       "team": "TEK9"
     },
     {
-      "byteCount": 5294,
+      "byteCount": 5312,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/decori-pandora-esports/config.cfg",
       "credit": "Decori",
       "era": "Uploaded 2011",
@@ -745,11 +745,11 @@
       "player": "Decori",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "92 of 299 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, timed key macros, settings of other games, settings the game protects and scripts that need other files.",
+        "changes": "91 of 299 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects and scripts that need other files. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "fd53f35f637c09d5bc8699f3ee2f111313c98d2d9ff7f0635229f3f2f66368e1",
+      "sha256": "37499c606ca8d77813ed7e0973d7f201a160d7e2a4b70212839e58a4a0927547",
       "sourceURL": "https://cfgfactory.com/skins/show/4d87b397dc5a6.html",
       "story": "From a collection of team configs on CFGFactory, which files this one under pandora eSports. The year is the upload date; the config itself gives none. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -758,7 +758,7 @@
       "team": "pandora eSports"
     },
     {
-      "byteCount": 5358,
+      "byteCount": 5376,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/dirty-octane/config.cfg",
       "credit": "dirty",
       "era": "Uploaded 2011",
@@ -773,11 +773,11 @@
       "player": "dirty",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "90 of 301 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+        "changes": "89 of 301 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "1a07fbb75cec59debe9c3169501214629b7d12d951aa1962d6125ece0ec255d3",
+      "sha256": "f583b575a8463a52d3459d2a3e3ae0ab159ebd460f9a7485077ee37608ba68e6",
       "sourceURL": "https://cfgfactory.com/skins/show/4d87b397dc5a6.html",
       "story": "From a collection of team configs on CFGFactory, which files this one under Octane. The year is the upload date; the config itself gives none. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -813,7 +813,7 @@
       ]
     },
     {
-      "byteCount": 5333,
+      "byteCount": 5369,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/dukkie-h2k-gaming/config.cfg",
       "credit": "dukkie",
       "era": "Classic era, around 2005 to 2008",
@@ -829,11 +829,11 @@
       "player": "dukkie",
       "provenance": {
         "attribution": "listed",
-        "changes": "89 of 299 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+        "changes": "87 of 299 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 2 keys keep only their main action.",
         "publishedBy": "configs.eu",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "e4862758bbf2a5450e43b1eeb4b3a790357cd0ebb85019dfe1c9041ee6efbda9",
+      "sha256": "2891f566f1bd03fa4ab1228f801093239296149a05557f4dcb7cf172b0baa49c",
       "sourceURL": "https://configs.eu/games/callofduty2/dukkie-cfg/",
       "story": "configs.eu lists this file under H2k Gaming. The hardware it names suggests 2005 to 2008; the page gives no date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -842,7 +842,7 @@
       "team": "H2k Gaming"
     },
     {
-      "byteCount": 5237,
+      "byteCount": 5255,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/ecu-tek9/config.cfg",
       "credit": "ecu",
       "era": "Classic era, around 2005 to 2008",
@@ -857,11 +857,11 @@
       "player": "ecu",
       "provenance": {
         "attribution": "listed",
-        "changes": "113 of 321 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games, settings the game protects, scripts that need other files, lines that close the game and lines the game can’t read.",
+        "changes": "112 of 321 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files, lines that close the game and lines the game can’t read. 1 key keeps only its main action.",
         "publishedBy": "configs.eu",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "6c63a7ef36b9e227953328487606801c2f3590accce9670825b4dc7039299bfd",
+      "sha256": "5c87f91f566ae82ba92cafef198a8e3794f8d7de5ddd5dc9abe0cc5eac6c1826",
       "sourceURL": "https://configs.eu/games/callofduty2/tek9-ecu-cfg/",
       "story": "configs.eu lists this file under TEK9. The hardware it names suggests 2005 to 2008; the page gives no date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -1039,7 +1039,7 @@
       ]
     },
     {
-      "byteCount": 5361,
+      "byteCount": 5379,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/fazero/config.cfg",
       "credit": "Fazero",
       "era": "2023 · Original 1.3",
@@ -1054,11 +1054,11 @@
       "player": "Fazero",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "99 of 308 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games, settings the game protects and scripts that need other files.",
+        "changes": "98 of 308 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files. 1 key keeps only its main action.",
         "publishedBy": "gamingcfg.com",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "69d3da11e3072207a85f0d522ea94d979e39f67adefbe2aaedd0016dcd19cc9e",
+      "sha256": "ee39eb80a4b0af92d67bd159707853acd8d2aa676ed0aa47e71d456c7c8f3e82",
       "sourceURL": "https://www.gamingcfg.com/config/Fazero",
       "story": "Uploaded to gamingcfg.com under this name in 2023. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -1151,7 +1151,7 @@
       ]
     },
     {
-      "byteCount": 7203,
+      "byteCount": 7226,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/gudely/config.cfg",
       "credit": "gudeLY",
       "era": "2015 · Original 1.3",
@@ -1166,11 +1166,11 @@
       "player": "gudeLY",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "574 of 851 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, timed key macros, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read.",
+        "changes": "573 of 851 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "dfe4b22796bf181dd152731b6df7c66c20975a2e37e361be7c409bf2e5bd71b0",
+      "sha256": "ebb70d7a8e8b133252d5d50913993f0f8ee5bff18852b531f845c0dfb18c3096",
       "sourceURL": "https://cfgfactory.com/skins/show/54bee791eb705.html",
       "story": "Uploaded to CFGFactory as gudeLY’s config in 2015. The year is the one the upload gives in its title, file name or text. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -1319,7 +1319,7 @@
       "team": "Reason Gaming"
     },
     {
-      "byteCount": 4915,
+      "byteCount": 4934,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/karen/config.cfg",
       "credit": "karen",
       "era": "2025 · CoD2x",
@@ -1335,11 +1335,11 @@
       "player": "karen",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "81 of 273 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects.",
+        "changes": "80 of 273 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 1 key keeps only its main action.",
         "publishedBy": "gamingcfg.com",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "a9694a7660447b2aabfa4bfb39e08ae441a021857b24141d673e9b7a9497984b",
+      "sha256": "c4bb3e9d22caff74767d52c0ccda6a3d3367a373bf03a876144c1c2af7e96202",
       "sourceURL": "https://www.gamingcfg.com/config/karen-cod2",
       "story": "Uploaded to gamingcfg.com under this name in 2025. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -1406,7 +1406,7 @@
       "team": "Serious Gaming"
     },
     {
-      "byteCount": 5230,
+      "byteCount": 5248,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/kasparov-serious-gaming-2/config.cfg",
       "credit": "kasparov",
       "era": "2007",
@@ -1421,11 +1421,11 @@
       "player": "kasparov",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "94 of 300 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+        "changes": "93 of 300 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "6e9335557b6ba7e7b911db3deb17c218800acfdfebb4d45654cd8f7e17975987",
+      "sha256": "c0fc62c1d3ad1e1fe27ac7fed8e55b4f757fbe8da8752960ed5ee005473b7a07",
       "sourceURL": "https://cfgfactory.com/skins/show/4e2046fb43f1f.html",
       "story": "From the Serious Gaming pack of configs on CFGFactory, where the file carries this name. The year is the one in the pack’s file name. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -1462,7 +1462,7 @@
       "team": "Team Speedlink"
     },
     {
-      "byteCount": 6379,
+      "byteCount": 6398,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/kleczysh/config.cfg",
       "credit": "klECZYSh",
       "era": "2025 · CoD2x",
@@ -1477,11 +1477,11 @@
       "player": "klECZYSh",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "372 of 611 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files.",
+        "changes": "371 of 611 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files. 1 key keeps only its main action.",
         "publishedBy": "gamingcfg.com",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "c197b1cc2866f395ed76aeeeee700640feaa279a2897eb76c9622e54931fb4aa",
+      "sha256": "d3ff5aa898d9342a99d835488437fd933a9c17b714a67cd1b2113ac96aaa3aba",
       "sourceURL": "https://www.gamingcfg.com/config/klECZYSh",
       "story": "Uploaded to gamingcfg.com under this name in 2025. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -1490,7 +1490,7 @@
       ]
     },
     {
-      "byteCount": 5310,
+      "byteCount": 5333,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/knaller-tek9/config.cfg",
       "credit": "KNALLER",
       "era": "Classic era, around 2005 to 2008",
@@ -1506,11 +1506,11 @@
       "player": "KNALLER",
       "provenance": {
         "attribution": "listed",
-        "changes": "99 of 310 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+        "changes": "98 of 310 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 1 key keeps only its main action.",
         "publishedBy": "configs.eu",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "af1a1b1cff41b55b7257e8ce76ea2790583c36ffc65c2def4e6b999382cf2e77",
+      "sha256": "58b100eba9aecb5e60691512f05df971cf617d58935b1803bfe95014a896f647",
       "sourceURL": "https://configs.eu/games/callofduty2/knaller-cfg/",
       "story": "configs.eu lists this file under TEK9. The hardware it names suggests 2005 to 2008; the page gives no date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -1741,6 +1741,34 @@
       "team": "eSuba"
     },
     {
+      "byteCount": 7162,
+      "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/lazyi-team-turpo/config.cfg",
+      "credit": "lazyi",
+      "era": "Uploaded 2011",
+      "facts": {
+        "frameCap": "250",
+        "resolution": "1280x1024",
+        "sensitivity": "3.5"
+      },
+      "feel": "Full textures, bright picture, 250 fps cap",
+      "id": "lazyi-team-turpo",
+      "platform": "windows",
+      "player": "lazyi",
+      "provenance": {
+        "attribution": "uploaded",
+        "changes": "564 of 840 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games and settings the game protects. 1 key keeps only its main action.",
+        "publishedBy": "cfgfactory.com",
+        "retrievedAt": "2026-12-22"
+      },
+      "sha256": "d949718119c6fc753bb8086476b42f7a3922f5597d9c41632d2fba81cbdb0c7f",
+      "sourceURL": "https://cfgfactory.com/skins/show/4d87b397dc5a6.html",
+      "story": "From a collection of team configs on CFGFactory, which files this one under Team Turpo. The year is the upload date; the config itself gives none. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+      "styleTags": [
+        "Classic era"
+      ],
+      "team": "Team Turpo"
+    },
+    {
       "byteCount": 5409,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/ledax2015/config.cfg",
       "credit": "LEDAX2015",
@@ -1826,7 +1854,7 @@
       "team": "H2k Gaming"
     },
     {
-      "byteCount": 5378,
+      "byteCount": 5396,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/luboshmir-esuba/config.cfg",
       "credit": "Luboshmir",
       "era": "Classic era, around 2005 to 2008",
@@ -1841,11 +1869,11 @@
       "player": "Luboshmir",
       "provenance": {
         "attribution": "listed",
-        "changes": "91 of 303 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+        "changes": "90 of 303 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 1 key keeps only its main action.",
         "publishedBy": "configs.eu",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "f116dcf9474f2f2d397b6084e98e50751dea081cca9a4a6aa3b6fe1309c52a2d",
+      "sha256": "4b066451ae8f7f94f88c812dda5a7ccf980118843569b25926036cf22c07b788",
       "sourceURL": "https://configs.eu/games/callofduty2/luboshmir-cfg/",
       "story": "configs.eu lists this file under eSuba. The hardware it names suggests 2005 to 2008; the page gives no date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -1939,7 +1967,7 @@
       "team": "Reason Gaming"
     },
     {
-      "byteCount": 6275,
+      "byteCount": 6293,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/lynx/config.cfg",
       "credit": "lynx",
       "era": "2012 · Original 1.3",
@@ -1954,11 +1982,11 @@
       "player": "lynx",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "345 of 583 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects and scripts that need other files.",
+        "changes": "344 of 583 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects and scripts that need other files. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "f72e9e1f8322cd49c9e76fa0a1f0cc53c642e3d60e62f32b348c496aa8eafbbe",
+      "sha256": "8685014546d900f7d22becd584e8d9e07bf094dc0d693f95b64c410d0243605e",
       "sourceURL": "https://cfgfactory.com/skins/show/50c223dc4eee0.html",
       "story": "Uploaded to CFGFactory as lynx’s config in 2012. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -2049,7 +2077,7 @@
       "team": "pandora eSports"
     },
     {
-      "byteCount": 5113,
+      "byteCount": 5140,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/maxxx1/config.cfg",
       "credit": "maxXx1",
       "era": "2026",
@@ -2065,11 +2093,11 @@
       "player": "maxXx1",
       "provenance": {
         "attribution": "self-published",
-        "changes": "93 of 295 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+        "changes": "92 of 295 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 1 key keeps only its main action.",
         "publishedBy": "GitHub",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "5317f9bdaadb6800c9fda3da393dc3e6608889c660806248d2d1e330b60f46ae",
+      "sha256": "28e5de70b87d1c1264c7a1eadd6433be918b1fbdbc8e3252a3cfd2580eaa0241",
       "sourceURL": "https://github.com/maxXx1/cod2/blob/main/config_mp.cfg",
       "story": "Published by the player in their own GitHub repository. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -2134,7 +2162,7 @@
       "team": "Dignitas"
     },
     {
-      "byteCount": 5124,
+      "byteCount": 5146,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/migzzz/config.cfg",
       "credit": "miGzZz",
       "era": "2017 · Original 1.3",
@@ -2149,11 +2177,11 @@
       "player": "miGzZz",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "73 of 276 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+        "changes": "72 of 276 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "40700a84ca001391f3ec4d9c1db197b156402eaa6e0652ea0e5391e774f017f7",
+      "sha256": "a45090b3429a8391df9a1db98a3a32bb3071ef06e6802f1f1005123736a84669",
       "sourceURL": "https://cfgfactory.com/skins/show/5872176a6345e.html",
       "story": "Uploaded to CFGFactory as miGzZz’s config in 2017. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -2469,7 +2497,7 @@
       "team": "H2k Gaming"
     },
     {
-      "byteCount": 5171,
+      "byteCount": 5193,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/nesh/config.cfg",
       "credit": "neSh",
       "era": "2022 · Original 1.3",
@@ -2484,11 +2512,11 @@
       "player": "neSh",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "515 of 718 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, timed key macros, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read.",
+        "changes": "514 of 718 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read. 1 key keeps only its main action.",
         "publishedBy": "gamingcfg.com",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "af1caa412e589aeb7262d5ee33213fc65ea821807d240b463612aa05fdfa270c",
+      "sha256": "da684a4817a7b23a8a3a7ce88533fe5be1e22d00c1ac78671d14f30e0c981ba2",
       "sourceURL": "https://www.gamingcfg.com/config/neSh",
       "story": "Uploaded to gamingcfg.com under this name in 2022. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -2639,7 +2667,7 @@
       "team": "eSuba"
     },
     {
-      "byteCount": 5336,
+      "byteCount": 5380,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/nrai-777/config.cfg",
       "credit": "nrai 777",
       "era": "2025 · CoD2x",
@@ -2654,11 +2682,11 @@
       "player": "nrai 777",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "320 of 528 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games, settings the game protects and scripts that need other files.",
+        "changes": "318 of 528 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files. 2 keys keep only their main action.",
         "publishedBy": "gamingcfg.com",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "746c83d65514aeecf12c448fb5f4ebc68b5c6e6c9fc543f53118430337ef41ba",
+      "sha256": "abc9c1efad46a7e364489f43154d9865253eb340368a343689f84532996d6eb4",
       "sourceURL": "https://www.gamingcfg.com/config/nrai-777",
       "story": "Uploaded to gamingcfg.com under this name in 2025. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -2667,7 +2695,7 @@
       ]
     },
     {
-      "byteCount": 5263,
+      "byteCount": 5282,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/nuki/config.cfg",
       "credit": "nUKI",
       "era": "2013 · Original 1.3",
@@ -2682,11 +2710,11 @@
       "player": "nUKI",
       "provenance": {
         "attribution": "self-published",
-        "changes": "93 of 300 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files.",
+        "changes": "92 of 300 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "54221d3aed1300a4e730363d1208e4af3732b9f8872726a9dbbf9dfaa2b83fdb",
+      "sha256": "1e65ec96e65ab8c91bdca33b3acd01e367ef098821c458c342b7db57a3cb5fa3",
       "sourceURL": "https://cfgfactory.com/skins/show/5274d0d70ad3b.html",
       "story": "Published on CFGFactory by the player in 2013. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -2694,7 +2722,7 @@
       ]
     },
     {
-      "byteCount": 5290,
+      "byteCount": 5309,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/nuki-2/config.cfg",
       "credit": "nUKI",
       "era": "2014 · Original 1.3",
@@ -2709,11 +2737,11 @@
       "player": "nUKI",
       "provenance": {
         "attribution": "self-published",
-        "changes": "91 of 301 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files.",
+        "changes": "90 of 301 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "3da58c421386a4745edfac55f553da9c66b09ee5e6e2e5bfa4ca1c60c3f05bac",
+      "sha256": "e5662a07b61096696105de9b7f6158e5e6d8ae97741ba3642fb46b94bb908d2f",
       "sourceURL": "https://cfgfactory.com/skins/show/533c537f2d8ce.html",
       "story": "Published on CFGFactory by the player in 2014. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -2890,7 +2918,7 @@
       "team": "check-six"
     },
     {
-      "byteCount": 5355,
+      "byteCount": 5373,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/passion-octane/config.cfg",
       "credit": "passion",
       "era": "Uploaded 2011",
@@ -2905,11 +2933,11 @@
       "player": "passion",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "86 of 298 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games, settings the game protects and scripts that need other files.",
+        "changes": "85 of 298 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "64ec6405b6eb1791c7d78876f9056c7f1e69b45918baf32fdab76c524e7eb7b4",
+      "sha256": "46d8f946bd907fa8dc9b981daee668b6aa7afde2accb4a6f34e05b39ee85631f",
       "sourceURL": "https://cfgfactory.com/skins/show/4d87b397dc5a6.html",
       "story": "From a collection of team configs on CFGFactory, which files this one under Octane. The year is the upload date; the config itself gives none. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -2918,7 +2946,7 @@
       "team": "Octane"
     },
     {
-      "byteCount": 5315,
+      "byteCount": 5333,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/pawadox/config.cfg",
       "credit": "PAWADOX",
       "era": "2012 · Original 1.3",
@@ -2933,11 +2961,11 @@
       "player": "PAWADOX",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "207 of 418 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+        "changes": "206 of 418 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "fffe614d6e878f7407a204a92445c4f22366be5c800fc3e7ec09c7e6e7c1173e",
+      "sha256": "beb92b9bfdba10091cf8edfc297ca4fd962169db02d9c2162f2ce6f284e30fe1",
       "sourceURL": "https://cfgfactory.com/skins/show/5083ecda8841b.html",
       "story": "Uploaded to CFGFactory as PAWADOX’s config in 2012. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -3001,7 +3029,7 @@
       "team": "Reason Gaming"
     },
     {
-      "byteCount": 5160,
+      "byteCount": 5175,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/plague-esuba/config.cfg",
       "credit": "plague",
       "era": "Uploaded 2011",
@@ -3016,11 +3044,11 @@
       "player": "plague",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "76 of 280 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games, settings the game protects and scripts that need other files.",
+        "changes": "75 of 280 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "a1b5db600840c9ac8f5e196dbf1f64dbc55c2e5eb99b09953a74ac1beb9ee0ad",
+      "sha256": "f0257b1f73fc078445f1b66f4a5d2c551f79dff02d89664cb7a346c8abd20dad",
       "sourceURL": "https://cfgfactory.com/skins/show/4d87b397dc5a6.html",
       "story": "From a collection of team configs on CFGFactory, which files this one under eSuba. The year is the upload date; the config itself gives none. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -3142,7 +3170,7 @@
       "team": "Team Pandemic"
     },
     {
-      "byteCount": 5377,
+      "byteCount": 5395,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/pwr-octane/config.cfg",
       "credit": "pwr",
       "era": "Uploaded 2011",
@@ -3157,11 +3185,11 @@
       "player": "pwr",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "85 of 297 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+        "changes": "84 of 297 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "70e335ac0957d76f9fa7b64436d2b8a84dacba7bdf06088a77322bf7e24ed20d",
+      "sha256": "601673dd5a64367a06764f22f9693db001d428f0dd6a4ea0f5cb35125d607571",
       "sourceURL": "https://cfgfactory.com/skins/show/4d87b397dc5a6.html",
       "story": "From a collection of team configs on CFGFactory, which files this one under Octane. The year is the upload date; the config itself gives none. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -3198,7 +3226,7 @@
       "team": "H2k Gaming"
     },
     {
-      "byteCount": 5140,
+      "byteCount": 5176,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/r0di-h2k-gaming/config.cfg",
       "credit": "r0di",
       "era": "2007",
@@ -3213,11 +3241,11 @@
       "player": "r0di",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "76 of 277 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+        "changes": "74 of 277 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 2 keys keep only their main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "85465c11e4138fc90741dcf6e59f31800d7df9ef4ff53ebcf44a5330a25fe683",
+      "sha256": "7b9aabf480f2964383cb335b0bc7491bc5b8fcb6ff3a8bfeff9766e5605598d9",
       "sourceURL": "https://cfgfactory.com/skins/show/4e2042ddd7120.html",
       "story": "From the H2k Gaming pack of configs on CFGFactory, where the file carries this name. The year is the one in the pack’s file name. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -3309,6 +3337,33 @@
         "Classic era"
       ],
       "team": "Serious Gaming"
+    },
+    {
+      "byteCount": 6391,
+      "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/raxem/config.cfg",
+      "credit": "raxem",
+      "era": "2011 · Original 1.3",
+      "facts": {
+        "frameCap": "222",
+        "resolution": "1280x720",
+        "sensitivity": "2.5"
+      },
+      "feel": "Flat textures, bright picture, 222 fps cap",
+      "id": "raxem",
+      "platform": "windows",
+      "player": "raxem",
+      "provenance": {
+        "attribution": "uploaded",
+        "changes": "233 of 478 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 6 keys keep only their main action.",
+        "publishedBy": "cfgfactory.com",
+        "retrievedAt": "2026-12-22"
+      },
+      "sha256": "3651da7d7925d505ef8c663abf1ecb500b1d96663e1279686022df570b652fb6",
+      "sourceURL": "https://cfgfactory.com/skins/show/4e8713cc5cef3.html",
+      "story": "Uploaded to CFGFactory as raxem’s config in 2011. The year is the one the upload gives in its title, file name or text. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+      "styleTags": [
+        "Modern"
+      ]
     },
     {
       "byteCount": 5307,
@@ -3480,7 +3535,7 @@
       "team": "Team Pandemic"
     },
     {
-      "byteCount": 5181,
+      "byteCount": 5262,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/roel-digital-mind/config.cfg",
       "credit": "Roel",
       "era": "2007",
@@ -3495,11 +3550,11 @@
       "player": "Roel",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "273 of 478 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, timed key macros, settings of other games, settings the game protects and lines the game can’t read.",
+        "changes": "269 of 478 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects and lines the game can’t read. 4 keys keep only their main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "51669c70826e52f52d90caf1301d425eb74a9709b684e63f149421329c9a21d8",
+      "sha256": "80655ded25fe850e13fb52a950259c10e2509294a3772d8ae33f8cdfa6652b5f",
       "sourceURL": "https://cfgfactory.com/skins/show/4e2039b80c7ff.html",
       "story": "From the Digital Mind pack of configs on CFGFactory, where the file carries this name. The year is the one in the pack’s file name. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -3536,7 +3591,7 @@
       "team": "Digital Mind"
     },
     {
-      "byteCount": 6371,
+      "byteCount": 6390,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/ruslan/config.cfg",
       "credit": "ruslan",
       "era": "2026 · CoD2x",
@@ -3551,11 +3606,11 @@
       "player": "ruslan",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "360 of 601 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files.",
+        "changes": "359 of 601 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files. 1 key keeps only its main action.",
         "publishedBy": "gamingcfg.com",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "e63b6c556e353c31f6da73d4482ce1e670739f5a9eedccf00ede5a8ef98244a6",
+      "sha256": "e32f6ef6ba35cf81f04f598fc5466eb50a3af739894893c94640a1ded3c066dd",
       "sourceURL": "https://www.gamingcfg.com/config/ruslan-cod2",
       "story": "Uploaded to gamingcfg.com under this name in 2026. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -3817,35 +3872,8 @@
       "team": "Dignitas"
     },
     {
-      "byteCount": 5295,
-      "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/skyr/config.cfg",
-      "credit": "SkyR",
-      "era": "2016 · Original 1.3",
-      "facts": {
-        "frameCap": "125",
-        "resolution": "800x600",
-        "sensitivity": "1.35"
-      },
-      "feel": "Flat textures, standard brightness, 125 fps cap",
-      "id": "skyr",
-      "platform": "windows",
-      "player": "SkyR",
-      "provenance": {
-        "attribution": "uploaded",
-        "changes": "89 of 299 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects.",
-        "publishedBy": "cfgfactory.com",
-        "retrievedAt": "2026-12-22"
-      },
-      "sha256": "0c8e9be84a9e2d88fb695ef87e59f182b91df234941d068f4bcb2dbcb6aa8cd9",
-      "sourceURL": "https://cfgfactory.com/skins/show/57a8bdc22218a.html",
-      "story": "Uploaded to CFGFactory as SkyR’s config in 2016. The year is the one the upload gives in its title, file name or text. Most of its settings match the listed solz config. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
-      "styleTags": [
-        "Modern"
-      ]
-    },
-    {
       "byteCount": 6996,
-      "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/skyr-2/config.cfg",
+      "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/skyr/config.cfg",
       "credit": "SkyR",
       "era": "2017 · Original 1.3",
       "facts": {
@@ -3854,7 +3882,7 @@
         "sensitivity": "0.33"
       },
       "feel": "Full textures, bright picture, 125 fps cap",
-      "id": "skyr-2",
+      "id": "skyr",
       "platform": "windows",
       "player": "SkyR",
       "provenance": {
@@ -3872,7 +3900,7 @@
     },
     {
       "byteCount": 5151,
-      "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/skyr-3/config.cfg",
+      "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/skyr-2/config.cfg",
       "credit": "SkyR",
       "era": "2017 · Original 1.3",
       "facts": {
@@ -3881,7 +3909,7 @@
         "sensitivity": "0.18"
       },
       "feel": "Full textures, standard brightness, 250 fps cap",
-      "id": "skyr-3",
+      "id": "skyr-2",
       "platform": "windows",
       "player": "SkyR",
       "provenance": {
@@ -3982,7 +4010,7 @@
       "team": "Team Speedlink"
     },
     {
-      "byteCount": 5590,
+      "byteCount": 5649,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/spox-h2k-gaming/config.cfg",
       "credit": "SpoX",
       "era": "Classic era, around 2005 to 2008",
@@ -3998,11 +4026,11 @@
       "player": "SpoX",
       "provenance": {
         "attribution": "listed",
-        "changes": "91 of 311 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+        "changes": "89 of 311 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 2 keys keep only their main action.",
         "publishedBy": "configs.eu",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "9d1eb943f50597a3b9289dd8f31cf34570aaa0d4a9d7687cc7fc3fa02d2c1abe",
+      "sha256": "90d6d1a55bac4393a82b0c163fea12489abf592be7b94fec88305b57f619fca8",
       "sourceURL": "https://configs.eu/games/callofduty2/spox-cfg/",
       "story": "configs.eu lists this file under H2k Gaming. The hardware it names suggests 2005 to 2008; the page gives no date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -4011,7 +4039,7 @@
       "team": "H2k Gaming"
     },
     {
-      "byteCount": 5397,
+      "byteCount": 5446,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/st4rk/config.cfg",
       "credit": "st4rk",
       "era": "2020 · Original 1.3",
@@ -4026,11 +4054,11 @@
       "player": "st4rk",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "362 of 571 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games, settings the game protects and scripts that need other files.",
+        "changes": "360 of 571 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files. 2 keys keep only their main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "90800f0c686a77893e5587551a08632b010ce2680535e121e3d4c2bbabd94e1b",
+      "sha256": "929ac9adf89e6a7e1f76277138354df59768e63e5c0f5be4ee4722f0673dbe84",
       "sourceURL": "https://cfgfactory.com/skins/show/5fd697ea87aa0.html",
       "story": "Uploaded to CFGFactory as st4rk’s config in 2020. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -4066,7 +4094,7 @@
       "team": "Logitech.fi"
     },
     {
-      "byteCount": 7319,
+      "byteCount": 7337,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/stranger/config.cfg",
       "credit": "Stranger",
       "era": "2013 · Original 1.3",
@@ -4081,11 +4109,11 @@
       "player": "Stranger",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "584 of 866 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, timed key macros, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read.",
+        "changes": "583 of 866 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "ef973422d0023403a30277231395862d28f1bf36b264aec2f863882e7ef9852e",
+      "sha256": "1f160b9309640a849b84d9cecce94b1ccafe6b7b101ee0dbd7f3b0842b3262fe",
       "sourceURL": "https://cfgfactory.com/skins/show/51c0226156a58.html",
       "story": "Uploaded to CFGFactory as Stranger’s config in 2013. The year is the one the upload gives in its title, file name or text. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -4176,7 +4204,7 @@
       ]
     },
     {
-      "byteCount": 7297,
+      "byteCount": 7315,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/superman/config.cfg",
       "credit": "SUPERMAN",
       "era": "2015 · Original 1.3",
@@ -4191,11 +4219,11 @@
       "player": "SUPERMAN",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "585 of 866 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, timed key macros, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read.",
+        "changes": "584 of 866 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "ebd9d3e8a616f81074bf9866a10f5c1b850516bf97bb3121d4807177a0e01071",
+      "sha256": "caf4f643a2059b4eaca75a2e6db48243f6a25cca6a9e5408635ed4893109a97f",
       "sourceURL": "https://cfgfactory.com/skins/show/5543a9564a254.html",
       "story": "Uploaded to CFGFactory as SUPERMAN’s config in 2015. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -4203,7 +4231,7 @@
       ]
     },
     {
-      "byteCount": 5250,
+      "byteCount": 5299,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/tee/config.cfg",
       "credit": "TEE",
       "era": "2021 · Original 1.3",
@@ -4218,11 +4246,11 @@
       "player": "TEE",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "92 of 299 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+        "changes": "90 of 299 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects. 2 keys keep only their main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "5a2dc173b718e21bb0e6448daccfb6d660ae18f8304b774c72215f2f6bd23854",
+      "sha256": "e2d69ac4a86d5511c093f4b7a05ac66919e897f433dd9d9fe07a854f635b461a",
       "sourceURL": "https://cfgfactory.com/skins/show/6052ed1c85daf.html",
       "story": "Uploaded to CFGFactory as TEE’s config in 2021. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -4258,7 +4286,7 @@
       "team": "Octane"
     },
     {
-      "byteCount": 5246,
+      "byteCount": 5265,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/thomas/config.cfg",
       "credit": "tHOMAS",
       "era": "2016 · Original 1.3",
@@ -4273,11 +4301,11 @@
       "player": "tHOMAS",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "122 of 328 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files, lines that close the game and lines the game can’t read.",
+        "changes": "121 of 328 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files, lines that close the game and lines the game can’t read. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "0de3a47e9168b986379d11b0d78add9cf3610ad4d68f25532919ce8a08603ee7",
+      "sha256": "041cd13e0ee683c7678e3cd96737618959e5f83667744539933cc470385185ea",
       "sourceURL": "https://cfgfactory.com/skins/show/56f48b230469f.html",
       "story": "Uploaded to CFGFactory as tHOMAS’s config in 2016. The year is the one the upload gives in its title, file name or text. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -4285,7 +4313,34 @@
       ]
     },
     {
-      "byteCount": 5365,
+      "byteCount": 5222,
+      "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/tonyi/config.cfg",
+      "credit": "TONYi",
+      "era": "2016 · Original 1.3",
+      "facts": {
+        "frameCap": "250",
+        "resolution": "800x600",
+        "sensitivity": "1.2"
+      },
+      "feel": "Flat textures, bright picture, 250 fps cap",
+      "id": "tonyi",
+      "platform": "windows",
+      "player": "TONYi",
+      "provenance": {
+        "attribution": "uploaded",
+        "changes": "267 of 475 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read. 1 key keeps only its main action.",
+        "publishedBy": "cfgfactory.com",
+        "retrievedAt": "2026-12-22"
+      },
+      "sha256": "295f1fbb0fbf62dd3515c2a4d82d8593b0dadca5e9151f516b063551df6a2933",
+      "sourceURL": "https://cfgfactory.com/skins/show/573232f24eb60.html",
+      "story": "Uploaded to CFGFactory as TONYi’s config in 2016. The year is the one the upload gives in its title, file name or text. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+      "styleTags": [
+        "Modern"
+      ]
+    },
+    {
+      "byteCount": 5399,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/tonyy/config.cfg",
       "credit": "T O N Yy",
       "era": "2015 · Original 1.3",
@@ -4300,11 +4355,11 @@
       "player": "T O N Yy",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "98 of 309 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games, settings the game protects and lines the game can’t read.",
+        "changes": "96 of 309 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and lines the game can’t read. 2 keys keep only their main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "057b98465f48ed5e178da82d43d39fc0f8e0592fb249ea6ec0cf1d754bc07fcf",
+      "sha256": "6bf19dec8a5e8e2f5b79ff5f9cdf3a78f8e2cac607e60f56493823d418583010",
       "sourceURL": "https://cfgfactory.com/skins/show/5606d4acf336b.html",
       "story": "Uploaded to CFGFactory as T O N Yy’s config in 2015. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -4340,7 +4395,7 @@
       "team": "Reason Gaming"
     },
     {
-      "byteCount": 6318,
+      "byteCount": 6337,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/toxaaz/config.cfg",
       "credit": "toxaaz",
       "era": "2025 · CoD2x",
@@ -4355,11 +4410,11 @@
       "player": "toxaaz",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "383 of 622 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files.",
+        "changes": "382 of 622 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files. 1 key keeps only its main action.",
         "publishedBy": "gamingcfg.com",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "1c9d46db463595e9d958cfb1c6616029a7328aed74332e49943326c1aeff58c6",
+      "sha256": "b2d8264e34bd52c4e019db3030cf4ebef9a26e04f37f9c1c363fecbec6cb15c6",
       "sourceURL": "https://www.gamingcfg.com/config/toxaaz-cod2",
       "story": "Uploaded to gamingcfg.com under this name in 2025. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -4368,7 +4423,7 @@
       ]
     },
     {
-      "byteCount": 6780,
+      "byteCount": 6799,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/toxaaz-2023/config.cfg",
       "credit": "toxaaz",
       "era": "2023 · Original 1.3",
@@ -4383,11 +4438,11 @@
       "player": "toxaaz",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "407 of 659 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files.",
+        "changes": "406 of 659 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files. 1 key keeps only its main action.",
         "publishedBy": "gamingcfg.com",
         "retrievedAt": "2026-10-06"
       },
-      "sha256": "7e69794e4ba8a5d5ded85ed9c37fdb6dcae5076580ae34e5cb26cfd8427b015a",
+      "sha256": "770af47614d5ef775efca8006766bbf3cdbbd3c214a58f83709c0e697b0c347e",
       "sourceURL": "https://www.gamingcfg.com/config/toxaaz-2k23",
       "story": "Uploaded to gamingcfg.com under this name in 2023. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -4479,7 +4534,7 @@
       ]
     },
     {
-      "byteCount": 5213,
+      "byteCount": 5231,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/ugy/config.cfg",
       "credit": "Ugy",
       "era": "2013 · Original 1.3",
@@ -4494,11 +4549,11 @@
       "player": "Ugy",
       "provenance": {
         "attribution": "self-published",
-        "changes": "116 of 321 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games, settings the game protects and lines that close the game.",
+        "changes": "115 of 321 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and lines that close the game. 1 key keeps only its main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "ecc3d0584758394adae43f3a24c6df65f5c509368ac091a99aa9c0fea4314e2a",
+      "sha256": "941f8246090aa63620d10d8545af3386d879cfe309a1c57507c106c6d4eebad1",
       "sourceURL": "https://cfgfactory.com/skins/show/51fa0f6e5b5fc.html",
       "story": "Published on CFGFactory by the player in 2013. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
@@ -4590,6 +4645,33 @@
       ]
     },
     {
+      "byteCount": 5416,
+      "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/weedpro/config.cfg",
+      "credit": "WeeDpro",
+      "era": "2013 · Original 1.3",
+      "facts": {
+        "frameCap": "125",
+        "resolution": "800x600",
+        "sensitivity": "4"
+      },
+      "feel": "Full textures, bright picture, 125 fps cap",
+      "id": "weedpro",
+      "platform": "windows",
+      "player": "WeeDpro",
+      "provenance": {
+        "attribution": "self-published",
+        "changes": "108 of 320 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files, server addresses and lines that close the game. 3 keys keep only their main action.",
+        "publishedBy": "cfgfactory.com",
+        "retrievedAt": "2026-12-22"
+      },
+      "sha256": "9daf16abd4521811e1e75480b28233afa7022af549fc15746c0d64dc081f4e19",
+      "sourceURL": "https://cfgfactory.com/skins/show/516010705b481.html",
+      "story": "Published on CFGFactory by the player in 2013. The year is the upload date. The read-me that came with it gives the mouse as 800 DPI.",
+      "styleTags": [
+        "Modern"
+      ]
+    },
+    {
       "byteCount": 5075,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/winkz-logitech-fi/config.cfg",
       "credit": "winkz",
@@ -4644,6 +4726,60 @@
         "Classic era"
       ],
       "team": "H2k Gaming"
+    },
+    {
+      "byteCount": 5187,
+      "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/xdancox/config.cfg",
+      "credit": "xDancox",
+      "era": "2012 · Original 1.3",
+      "facts": {
+        "frameCap": "250",
+        "resolution": "1024x768",
+        "sensitivity": "5"
+      },
+      "feel": "Full textures, standard brightness, 250 fps cap",
+      "id": "xdancox",
+      "platform": "windows",
+      "player": "xDancox",
+      "provenance": {
+        "attribution": "self-published",
+        "changes": "311 of 516 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games, settings the game protects and lines the game can’t read. 1 key keeps only its main action.",
+        "publishedBy": "cfgfactory.com",
+        "retrievedAt": "2026-12-22"
+      },
+      "sha256": "695abab50f3e491204371d61d63beecc6cfcd1d628dc3fe05f9070b684b849b2",
+      "sourceURL": "https://cfgfactory.com/skins/show/4f8a7eb2e9266.html",
+      "story": "Published on CFGFactory by the player in 2012. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+      "styleTags": [
+        "Modern"
+      ]
+    },
+    {
+      "byteCount": 5202,
+      "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/xdancox-2/config.cfg",
+      "credit": "xDancox",
+      "era": "2012 · Original 1.3",
+      "facts": {
+        "frameCap": "125",
+        "resolution": "1024x768",
+        "sensitivity": "1.5"
+      },
+      "feel": "Full textures, standard brightness, 125 fps cap",
+      "id": "xdancox-2",
+      "platform": "windows",
+      "player": "xDancox",
+      "provenance": {
+        "attribution": "self-published",
+        "changes": "306 of 511 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games, settings the game protects and lines the game can’t read. 1 key keeps only its main action.",
+        "publishedBy": "cfgfactory.com",
+        "retrievedAt": "2026-12-22"
+      },
+      "sha256": "8aaad319fc21389444eaee3f39f4f155d2778256a22b6170fdb8badcef981812",
+      "sourceURL": "https://cfgfactory.com/skins/show/4ff61275701ee.html",
+      "story": "Published on CFGFactory by the player in 2012. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+      "styleTags": [
+        "Modern"
+      ]
     },
     {
       "byteCount": 5214,
@@ -4784,7 +4920,7 @@
       ]
     },
     {
-      "byteCount": 5191,
+      "byteCount": 5225,
       "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/zem-serious-gaming/config.cfg",
       "credit": "zem",
       "era": "2007",
@@ -4799,17 +4935,71 @@
       "player": "zem",
       "provenance": {
         "attribution": "uploaded",
-        "changes": "103 of 306 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, timed key macros, settings of other games, settings the game protects and lines the game can’t read.",
+        "changes": "101 of 306 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects and lines the game can’t read. 2 keys keep only their main action.",
         "publishedBy": "cfgfactory.com",
         "retrievedAt": "2026-12-22"
       },
-      "sha256": "124ff381a70c2a7e0432ff9e78411fb001d3374be5a3b571dd7ed73a7ae7be47",
+      "sha256": "653bd98139e88b8b1bf2ae3400e7485f597bf5ff14e039723483a6e673f95e75",
       "sourceURL": "https://cfgfactory.com/skins/show/4e2046fb43f1f.html",
       "story": "From the Serious Gaming pack of configs on CFGFactory, where the file carries this name. The year is the one in the pack’s file name. The Digital Mind pack carries the same file. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
       "styleTags": [
         "Classic era"
       ],
       "team": "Serious Gaming"
+    },
+    {
+      "byteCount": 5426,
+      "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/ziky/config.cfg",
+      "credit": "ZiKY",
+      "era": "2012 · Original 1.3",
+      "facts": {
+        "frameCap": "250",
+        "resolution": "1024x768",
+        "sensitivity": "1.7897"
+      },
+      "feel": "Full textures, bright picture, 250 fps cap",
+      "id": "ziky",
+      "platform": "windows",
+      "player": "ZiKY",
+      "provenance": {
+        "attribution": "self-published",
+        "changes": "94 of 303 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects and lines that close the game. 1 key keeps only its main action.",
+        "publishedBy": "cfgfactory.com",
+        "retrievedAt": "2026-12-22"
+      },
+      "sha256": "8307cebca7bc6849b184812ce3851a2f03a96c55d9a7a76a032d9df4b460bcb0",
+      "sourceURL": "https://cfgfactory.com/skins/show/4f82cd5e1e65f.html",
+      "story": "Published on CFGFactory by the player in 2012. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+      "styleTags": [
+        "Modern"
+      ]
+    },
+    {
+      "byteCount": 5447,
+      "configURL": "https://raw.githubusercontent.com/cod2unbound/cod2-configs/main/entries/ziky-2/config.cfg",
+      "credit": "ZiKY",
+      "era": "2012 · Original 1.3",
+      "facts": {
+        "frameCap": "250",
+        "resolution": "1280x1024",
+        "sensitivity": "1"
+      },
+      "feel": "Full textures, bright picture, 250 fps cap",
+      "id": "ziky-2",
+      "platform": "windows",
+      "player": "ZiKY",
+      "provenance": {
+        "attribution": "self-published",
+        "changes": "100 of 312 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects and lines that close the game. 2 keys keep only their main action.",
+        "publishedBy": "cfgfactory.com",
+        "retrievedAt": "2026-12-22"
+      },
+      "sha256": "18fdbfbeaa7b245c68001eaae9e7d6d61b512d9c5ba0ba69c9652fb1b977e28a",
+      "sourceURL": "https://cfgfactory.com/skins/show/5050f40926a3d.html",
+      "story": "Published on CFGFactory by the player in 2012. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+      "styleTags": [
+        "Modern"
+      ]
     },
     {
       "byteCount": 5277,
