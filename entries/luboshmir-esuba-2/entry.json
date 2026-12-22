@@ -1,0 +1,24 @@
+{
+  "credit": "Luboshmir",
+  "era": "2007",
+  "facts": {
+    "frameCap": "333",
+    "resolution": "800x600",
+    "sensitivity": "2.6"
+  },
+  "feel": "Flat textures, bright picture, 333 fps cap",
+  "platform": "windows",
+  "player": "Luboshmir",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "90 of 300 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/4e203fe45039d.html",
+  "story": "From the eSuba pack of configs on CFGFactory, where the file carries this name. The year is the one in the pack’s file name. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Classic era"
+  ],
+  "team": "eSuba"
+}

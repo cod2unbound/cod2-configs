@@ -1,0 +1,24 @@
+{
+  "credit": "qwertYYY",
+  "era": "2007",
+  "facts": {
+    "frameCap": "125",
+    "resolution": "1920x1200",
+    "sensitivity": "0.8"
+  },
+  "feel": "Flat textures, bright picture, 125 fps cap",
+  "platform": "windows",
+  "player": "qwertYYY",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "77 of 289 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/4e2042ddd7120.html",
+  "story": "From the H2k Gaming pack of configs on CFGFactory, where the file carries this name. The year is the one in the pack’s file name. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Classic era"
+  ],
+  "team": "H2k Gaming"
+}

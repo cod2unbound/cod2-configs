@@ -1,4 +1,36 @@
 {
+  "47-check-six": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 202,
+      "importable": 202,
+      "needsOK": 30,
+      "safe": 172
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 202,
+      "importable": 202,
+      "needsOK": 34,
+      "safe": 168
+    }
+  },
+  "anabot": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 29,
+      "safe": 176
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 33,
+      "safe": 172
+    }
+  },
   "anfeli": {
     "cod2x": {
       "blocked": 0,
@@ -15,6 +47,38 @@
       "safe": 170
     }
   },
+  "anox1a-20id": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 213,
+      "importable": 213,
+      "needsOK": 34,
+      "safe": 179
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 213,
+      "importable": 213,
+      "needsOK": 38,
+      "safe": 175
+    }
+  },
+  "anttoni-pandora-esports": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 212,
+      "importable": 212,
+      "needsOK": 34,
+      "safe": 178
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 212,
+      "importable": 212,
+      "needsOK": 38,
+      "safe": 174
+    }
+  },
   "azteck-n3u": {
     "cod2x": {
       "blocked": 0,
@@ -29,6 +93,22 @@
       "importable": 204,
       "needsOK": 35,
       "safe": 169
+    }
+  },
+  "bambi": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 212,
+      "importable": 212,
+      "needsOK": 33,
+      "safe": 179
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 212,
+      "importable": 212,
+      "needsOK": 37,
+      "safe": 175
     }
   },
   "bazsey": {
@@ -63,6 +143,38 @@
       "safe": 182
     }
   },
+  "berry-team-turpo": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 204,
+      "importable": 204,
+      "needsOK": 30,
+      "safe": 174
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 204,
+      "importable": 204,
+      "needsOK": 34,
+      "safe": 170
+    }
+  },
+  "blackmane-dignitas": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 156,
+      "importable": 156,
+      "needsOK": 7,
+      "safe": 149
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 156,
+      "importable": 156,
+      "needsOK": 11,
+      "safe": 145
+    }
+  },
   "blooregardqkazoo": {
     "cod2x": {
       "blocked": 0,
@@ -77,6 +189,150 @@
       "importable": 201,
       "needsOK": 32,
       "safe": 169
+    }
+  },
+  "blx-esuba": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 228,
+      "importable": 228,
+      "needsOK": 38,
+      "safe": 190
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 228,
+      "importable": 228,
+      "needsOK": 42,
+      "safe": 186
+    }
+  },
+  "breazi-digital-mind": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 202,
+      "importable": 202,
+      "needsOK": 31,
+      "safe": 171
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 202,
+      "importable": 202,
+      "needsOK": 35,
+      "safe": 167
+    }
+  },
+  "brett-20id": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 31,
+      "safe": 174
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 35,
+      "safe": 170
+    }
+  },
+  "credible-check-six": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 211,
+      "importable": 211,
+      "needsOK": 33,
+      "safe": 178
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 211,
+      "importable": 211,
+      "needsOK": 37,
+      "safe": 174
+    }
+  },
+  "criminal-20id": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 220,
+      "importable": 220,
+      "needsOK": 34,
+      "safe": 186
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 220,
+      "importable": 220,
+      "needsOK": 38,
+      "safe": 182
+    }
+  },
+  "crow-check-six": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 212,
+      "importable": 212,
+      "needsOK": 33,
+      "safe": 179
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 212,
+      "importable": 212,
+      "needsOK": 37,
+      "safe": 175
+    }
+  },
+  "crzg-team-pandemic": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 213,
+      "importable": 213,
+      "needsOK": 32,
+      "safe": 181
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 213,
+      "importable": 213,
+      "needsOK": 36,
+      "safe": 177
+    }
+  },
+  "d1ablo-mym": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 204,
+      "importable": 204,
+      "needsOK": 29,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 204,
+      "importable": 204,
+      "needsOK": 33,
+      "safe": 171
+    }
+  },
+  "d3do": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 206,
+      "importable": 206,
+      "needsOK": 32,
+      "safe": 174
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 206,
+      "importable": 206,
+      "needsOK": 36,
+      "safe": 170
     }
   },
   "dannyboydnk": {
@@ -143,6 +399,70 @@
       "safe": 169
     }
   },
+  "davy-tek9-3": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 30,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 34,
+      "safe": 171
+    }
+  },
+  "decori-pandora-esports": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 33,
+      "safe": 174
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 37,
+      "safe": 170
+    }
+  },
+  "dirty-octane": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 211,
+      "importable": 211,
+      "needsOK": 34,
+      "safe": 177
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 211,
+      "importable": 211,
+      "needsOK": 38,
+      "safe": 173
+    }
+  },
+  "dox": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 34,
+      "safe": 176
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 38,
+      "safe": 172
+    }
+  },
   "dukkie-h2k-gaming": {
     "cod2x": {
       "blocked": 0,
@@ -172,6 +492,38 @@
       "commands": 208,
       "importable": 208,
       "needsOK": 35,
+      "safe": 173
+    }
+  },
+  "eetu-team-turpo": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 279,
+      "importable": 279,
+      "needsOK": 104,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 279,
+      "importable": 279,
+      "needsOK": 108,
+      "safe": 171
+    }
+  },
+  "eevokki-pandora-esports": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 30,
+      "safe": 177
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 34,
       "safe": 173
     }
   },
@@ -207,6 +559,22 @@
       "safe": 179
     }
   },
+  "f3kalie-dslash": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 209,
+      "importable": 209,
+      "needsOK": 34,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 209,
+      "importable": 209,
+      "needsOK": 38,
+      "safe": 171
+    }
+  },
   "fajt": {
     "cod2x": {
       "blocked": 0,
@@ -239,6 +607,38 @@
       "safe": 177
     }
   },
+  "flak-20id": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 208,
+      "importable": 208,
+      "needsOK": 31,
+      "safe": 177
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 208,
+      "importable": 208,
+      "needsOK": 35,
+      "safe": 173
+    }
+  },
+  "fuchsstute-team-speedlink": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 204,
+      "importable": 204,
+      "needsOK": 29,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 204,
+      "importable": 204,
+      "needsOK": 33,
+      "safe": 171
+    }
+  },
   "gpsevdiotis": {
     "cod2x": {
       "blocked": 0,
@@ -252,6 +652,38 @@
       "commands": 256,
       "importable": 256,
       "needsOK": 82,
+      "safe": 174
+    }
+  },
+  "gudely": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 277,
+      "importable": 277,
+      "needsOK": 104,
+      "safe": 173
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 277,
+      "importable": 277,
+      "needsOK": 108,
+      "safe": 169
+    }
+  },
+  "havax-20id": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 287,
+      "importable": 287,
+      "needsOK": 109,
+      "safe": 178
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 287,
+      "importable": 287,
+      "needsOK": 113,
       "safe": 174
     }
   },
@@ -271,6 +703,22 @@
       "safe": 174
     }
   },
+  "holic-team-turpo": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 203,
+      "importable": 203,
+      "needsOK": 28,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 203,
+      "importable": 203,
+      "needsOK": 32,
+      "safe": 171
+    }
+  },
   "jonzku-logitech-fi": {
     "cod2x": {
       "blocked": 0,
@@ -285,6 +733,22 @@
       "importable": 211,
       "needsOK": 35,
       "safe": 176
+    }
+  },
+  "junior-reason-gaming": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 32,
+      "safe": 178
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 36,
+      "safe": 174
     }
   },
   "karen": {
@@ -335,6 +799,38 @@
       "safe": 173
     }
   },
+  "kasparov-serious-gaming-2": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 206,
+      "importable": 206,
+      "needsOK": 31,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 206,
+      "importable": 206,
+      "needsOK": 35,
+      "safe": 171
+    }
+  },
+  "kazaa-team-speedlink": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 32,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 36,
+      "safe": 171
+    }
+  },
   "kleczysh": {
     "cod2x": {
       "blocked": 0,
@@ -383,6 +879,38 @@
       "safe": 172
     }
   },
+  "knaller-tek9-3": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 211,
+      "importable": 211,
+      "needsOK": 35,
+      "safe": 176
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 211,
+      "importable": 211,
+      "needsOK": 39,
+      "safe": 172
+    }
+  },
+  "kohlii-dslash": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 202,
+      "importable": 202,
+      "needsOK": 30,
+      "safe": 172
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 202,
+      "importable": 202,
+      "needsOK": 34,
+      "safe": 168
+    }
+  },
   "kohliii-h2k-gaming": {
     "cod2x": {
       "blocked": 0,
@@ -397,6 +925,38 @@
       "importable": 208,
       "needsOK": 38,
       "safe": 170
+    }
+  },
+  "kosmo": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 288,
+      "importable": 288,
+      "needsOK": 107,
+      "safe": 181
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 288,
+      "importable": 288,
+      "needsOK": 111,
+      "safe": 177
+    }
+  },
+  "kreowski": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 259,
+      "importable": 259,
+      "needsOK": 82,
+      "safe": 177
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 259,
+      "importable": 259,
+      "needsOK": 86,
+      "safe": 173
     }
   },
   "l-king-tek9": {
@@ -463,6 +1023,22 @@
       "safe": 180
     }
   },
+  "lrs-h2k-gaming": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 211,
+      "importable": 211,
+      "needsOK": 31,
+      "safe": 180
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 211,
+      "importable": 211,
+      "needsOK": 35,
+      "safe": 176
+    }
+  },
   "luboshmir-esuba": {
     "cod2x": {
       "blocked": 0,
@@ -477,6 +1053,22 @@
       "importable": 211,
       "needsOK": 38,
       "safe": 174
+    }
+  },
+  "luboshmir-esuba-2": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 209,
+      "needsOK": 34,
+      "safe": 176
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 209,
+      "needsOK": 38,
+      "safe": 172
     }
   },
   "luckeeeer-esuba": {
@@ -511,6 +1103,70 @@
       "safe": 177
     }
   },
+  "lynx": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 238,
+      "importable": 238,
+      "needsOK": 64,
+      "safe": 174
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 238,
+      "importable": 238,
+      "needsOK": 68,
+      "safe": 170
+    }
+  },
+  "magu": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 214,
+      "importable": 214,
+      "needsOK": 37,
+      "safe": 177
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 214,
+      "importable": 214,
+      "needsOK": 41,
+      "safe": 173
+    }
+  },
+  "mailman-20id": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 206,
+      "importable": 206,
+      "needsOK": 29,
+      "safe": 177
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 206,
+      "importable": 206,
+      "needsOK": 33,
+      "safe": 173
+    }
+  },
+  "maxxor-pandora-esports": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 31,
+      "safe": 176
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 35,
+      "safe": 172
+    }
+  },
   "maxxx1": {
     "cod2x": {
       "blocked": 0,
@@ -527,6 +1183,22 @@
       "safe": 169
     }
   },
+  "melkor-20id": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 209,
+      "importable": 209,
+      "needsOK": 34,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 209,
+      "importable": 209,
+      "needsOK": 38,
+      "safe": 171
+    }
+  },
   "mick-dignitas": {
     "cod2x": {
       "blocked": 0,
@@ -541,6 +1213,86 @@
       "importable": 207,
       "needsOK": 34,
       "safe": 173
+    }
+  },
+  "migzzz": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 203,
+      "importable": 203,
+      "needsOK": 32,
+      "safe": 171
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 203,
+      "importable": 203,
+      "needsOK": 36,
+      "safe": 167
+    }
+  },
+  "miller-20id": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 208,
+      "importable": 208,
+      "needsOK": 33,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 208,
+      "importable": 208,
+      "needsOK": 37,
+      "safe": 171
+    }
+  },
+  "miller-check-six": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 214,
+      "importable": 214,
+      "needsOK": 32,
+      "safe": 182
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 214,
+      "importable": 214,
+      "needsOK": 36,
+      "safe": 178
+    }
+  },
+  "miller-team-pandemic": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 214,
+      "importable": 214,
+      "needsOK": 32,
+      "safe": 182
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 214,
+      "importable": 214,
+      "needsOK": 36,
+      "safe": 178
+    }
+  },
+  "mint-dignitas": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 32,
+      "safe": 178
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 36,
+      "safe": 174
     }
   },
   "mistalow-h2k-gaming": {
@@ -575,6 +1327,22 @@
       "safe": 169
     }
   },
+  "mort-team-pandemic": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 31,
+      "safe": 174
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 35,
+      "safe": 170
+    }
+  },
   "mozart": {
     "cod2x": {
       "blocked": 0,
@@ -607,6 +1375,22 @@
       "safe": 168
     }
   },
+  "nabore-team-pandemic": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 213,
+      "importable": 213,
+      "needsOK": 30,
+      "safe": 183
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 213,
+      "importable": 213,
+      "needsOK": 34,
+      "safe": 179
+    }
+  },
   "nb-h2k-gaming": {
     "cod2x": {
       "blocked": 0,
@@ -637,6 +1421,54 @@
       "importable": 201,
       "needsOK": 34,
       "safe": 169
+    }
+  },
+  "nicko-esuba": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 216,
+      "importable": 216,
+      "needsOK": 35,
+      "safe": 181
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 216,
+      "importable": 216,
+      "needsOK": 39,
+      "safe": 177
+    }
+  },
+  "niggle-reason-gaming": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 208,
+      "importable": 208,
+      "needsOK": 32,
+      "safe": 176
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 208,
+      "importable": 208,
+      "needsOK": 36,
+      "safe": 172
+    }
+  },
+  "nightwalker-team-speedlink": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 31,
+      "safe": 174
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 35,
+      "safe": 170
     }
   },
   "nio-esuba": {
@@ -687,6 +1519,54 @@
       "safe": 172
     }
   },
+  "nuki": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 32,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 36,
+      "safe": 171
+    }
+  },
+  "nuki-2": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 34,
+      "safe": 176
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 38,
+      "safe": 172
+    }
+  },
+  "nutec-serious-gaming": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 201,
+      "importable": 201,
+      "needsOK": 31,
+      "safe": 170
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 201,
+      "importable": 201,
+      "needsOK": 35,
+      "safe": 166
+    }
+  },
   "ozwald-tek9": {
     "cod2x": {
       "blocked": 0,
@@ -701,6 +1581,38 @@
       "importable": 209,
       "needsOK": 35,
       "safe": 175
+    }
+  },
+  "ozwald-tek9-2": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 213,
+      "importable": 213,
+      "needsOK": 34,
+      "safe": 179
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 213,
+      "importable": 213,
+      "needsOK": 38,
+      "safe": 175
+    }
+  },
+  "ozwald-tek9-3": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 214,
+      "importable": 212,
+      "needsOK": 33,
+      "safe": 181
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 214,
+      "importable": 212,
+      "needsOK": 37,
+      "safe": 177
     }
   },
   "palzm-dignitas": {
@@ -719,6 +1631,118 @@
       "safe": 174
     }
   },
+  "panther-check-six": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 220,
+      "importable": 220,
+      "needsOK": 39,
+      "safe": 181
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 220,
+      "importable": 220,
+      "needsOK": 43,
+      "safe": 177
+    }
+  },
+  "passion-octane": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 212,
+      "importable": 212,
+      "needsOK": 36,
+      "safe": 176
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 212,
+      "importable": 212,
+      "needsOK": 40,
+      "safe": 172
+    }
+  },
+  "pawadox": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 211,
+      "importable": 211,
+      "needsOK": 33,
+      "safe": 178
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 211,
+      "importable": 211,
+      "needsOK": 37,
+      "safe": 174
+    }
+  },
+  "philcollins-check-six": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 224,
+      "importable": 224,
+      "needsOK": 38,
+      "safe": 186
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 224,
+      "importable": 224,
+      "needsOK": 42,
+      "safe": 182
+    }
+  },
+  "phonic9-reason-gaming": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 203,
+      "importable": 203,
+      "needsOK": 30,
+      "safe": 173
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 203,
+      "importable": 203,
+      "needsOK": 34,
+      "safe": 169
+    }
+  },
+  "plague-esuba": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 204,
+      "importable": 204,
+      "needsOK": 32,
+      "safe": 172
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 204,
+      "importable": 204,
+      "needsOK": 36,
+      "safe": 168
+    }
+  },
+  "plague-esuba-2": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 209,
+      "importable": 209,
+      "needsOK": 32,
+      "safe": 177
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 209,
+      "importable": 209,
+      "needsOK": 36,
+      "safe": 173
+    }
+  },
   "plaxz": {
     "cod2x": {
       "blocked": 0,
@@ -733,6 +1757,22 @@
       "importable": 202,
       "needsOK": 33,
       "safe": 169
+    }
+  },
+  "plazma-dignitas": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 220,
+      "importable": 220,
+      "needsOK": 35,
+      "safe": 185
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 220,
+      "importable": 220,
+      "needsOK": 39,
+      "safe": 181
     }
   },
   "prank-team-pandemic": {
@@ -751,6 +1791,54 @@
       "safe": 176
     }
   },
+  "pwr-octane": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 212,
+      "importable": 212,
+      "needsOK": 35,
+      "safe": 177
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 212,
+      "importable": 212,
+      "needsOK": 39,
+      "safe": 173
+    }
+  },
+  "qwertyyy-h2k-gaming": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 212,
+      "importable": 212,
+      "needsOK": 33,
+      "safe": 179
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 212,
+      "importable": 212,
+      "needsOK": 37,
+      "safe": 175
+    }
+  },
+  "r0di-h2k-gaming": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 201,
+      "importable": 201,
+      "needsOK": 29,
+      "safe": 172
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 201,
+      "importable": 201,
+      "needsOK": 33,
+      "safe": 168
+    }
+  },
   "r1k-serious-gaming": {
     "cod2x": {
       "blocked": 0,
@@ -767,6 +1855,22 @@
       "safe": 175
     }
   },
+  "rappieaazz-h2k-gaming": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 198,
+      "importable": 198,
+      "needsOK": 30,
+      "safe": 168
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 198,
+      "importable": 198,
+      "needsOK": 34,
+      "safe": 164
+    }
+  },
   "rapz-serious-gaming": {
     "cod2x": {
       "blocked": 0,
@@ -781,6 +1885,70 @@
       "importable": 203,
       "needsOK": 35,
       "safe": 168
+    }
+  },
+  "rayzer-20id": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 31,
+      "safe": 179
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 35,
+      "safe": 175
+    }
+  },
+  "raz-dignitas": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 203,
+      "importable": 203,
+      "needsOK": 28,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 203,
+      "importable": 203,
+      "needsOK": 32,
+      "safe": 171
+    }
+  },
+  "rez-20id": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 32,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 36,
+      "safe": 171
+    }
+  },
+  "rob-wiz-20id": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 227,
+      "importable": 227,
+      "needsOK": 43,
+      "safe": 184
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 227,
+      "importable": 227,
+      "needsOK": 47,
+      "safe": 180
     }
   },
   "rob-wiz-team-pandemic": {
@@ -815,6 +1983,38 @@
       "safe": 169
     }
   },
+  "roel-digital-mind": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 32,
+      "safe": 173
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 36,
+      "safe": 169
+    }
+  },
+  "roy-digital-mind": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 213,
+      "importable": 213,
+      "needsOK": 30,
+      "safe": 183
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 213,
+      "importable": 213,
+      "needsOK": 34,
+      "safe": 179
+    }
+  },
   "ruslan": {
     "cod2x": {
       "blocked": 0,
@@ -847,6 +2047,54 @@
       "safe": 172
     }
   },
+  "sacrim-pandora-esports": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 211,
+      "importable": 211,
+      "needsOK": 31,
+      "safe": 180
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 211,
+      "importable": 211,
+      "needsOK": 35,
+      "safe": 176
+    }
+  },
+  "seal-check-six": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 221,
+      "importable": 221,
+      "needsOK": 40,
+      "safe": 181
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 221,
+      "importable": 221,
+      "needsOK": 44,
+      "safe": 177
+    }
+  },
+  "sealion-check-six": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 219,
+      "importable": 219,
+      "needsOK": 39,
+      "safe": 180
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 219,
+      "importable": 219,
+      "needsOK": 43,
+      "safe": 176
+    }
+  },
   "sec-logitech-fi": {
     "cod2x": {
       "blocked": 0,
@@ -861,6 +2109,54 @@
       "importable": 199,
       "needsOK": 34,
       "safe": 165
+    }
+  },
+  "sirefrosty-check-six": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 209,
+      "importable": 209,
+      "needsOK": 37,
+      "safe": 172
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 209,
+      "importable": 209,
+      "needsOK": 41,
+      "safe": 168
+    }
+  },
+  "skalt-dslash": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 208,
+      "importable": 208,
+      "needsOK": 32,
+      "safe": 176
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 208,
+      "importable": 208,
+      "needsOK": 36,
+      "safe": 172
+    }
+  },
+  "skins-check-six": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 32,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 36,
+      "safe": 171
     }
   },
   "skipz-dignitas": {
@@ -879,6 +2175,70 @@
       "safe": 180
     }
   },
+  "skyr": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 31,
+      "safe": 179
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 35,
+      "safe": 175
+    }
+  },
+  "skyr-2": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 268,
+      "importable": 268,
+      "needsOK": 93,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 268,
+      "importable": 268,
+      "needsOK": 97,
+      "safe": 171
+    }
+  },
+  "skyr-3": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 203,
+      "importable": 203,
+      "needsOK": 29,
+      "safe": 174
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 203,
+      "importable": 203,
+      "needsOK": 33,
+      "safe": 170
+    }
+  },
+  "snipercraft-20id": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 33,
+      "safe": 174
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 37,
+      "safe": 170
+    }
+  },
   "solz-serious-gaming": {
     "cod2x": {
       "blocked": 0,
@@ -893,6 +2253,22 @@
       "importable": 209,
       "needsOK": 35,
       "safe": 174
+    }
+  },
+  "spar-team-speedlink": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 202,
+      "importable": 202,
+      "needsOK": 28,
+      "safe": 174
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 202,
+      "importable": 202,
+      "needsOK": 32,
+      "safe": 170
     }
   },
   "spox-h2k-gaming": {
@@ -911,6 +2287,22 @@
       "safe": 185
     }
   },
+  "st4rk": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 209,
+      "importable": 209,
+      "needsOK": 33,
+      "safe": 176
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 209,
+      "importable": 209,
+      "needsOK": 37,
+      "safe": 172
+    }
+  },
   "stim-logitech-fi": {
     "cod2x": {
       "blocked": 0,
@@ -925,6 +2317,22 @@
       "importable": 206,
       "needsOK": 36,
       "safe": 170
+    }
+  },
+  "stranger": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 282,
+      "importable": 282,
+      "needsOK": 105,
+      "safe": 177
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 282,
+      "importable": 282,
+      "needsOK": 109,
+      "safe": 173
     }
   },
   "street-esuba": {
@@ -943,6 +2351,22 @@
       "safe": 147
     }
   },
+  "street-esuba-2": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 34,
+      "safe": 176
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 38,
+      "safe": 172
+    }
+  },
   "strumfich": {
     "cod2x": {
       "blocked": 0,
@@ -957,6 +2381,86 @@
       "importable": 204,
       "needsOK": 36,
       "safe": 168
+    }
+  },
+  "superman": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 281,
+      "importable": 281,
+      "needsOK": 105,
+      "safe": 176
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 281,
+      "importable": 281,
+      "needsOK": 109,
+      "safe": 172
+    }
+  },
+  "tee": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 30,
+      "safe": 177
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 34,
+      "safe": 173
+    }
+  },
+  "tgzy-octane": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 217,
+      "importable": 217,
+      "needsOK": 37,
+      "safe": 180
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 217,
+      "importable": 217,
+      "needsOK": 41,
+      "safe": 176
+    }
+  },
+  "thomas": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 206,
+      "importable": 206,
+      "needsOK": 34,
+      "safe": 172
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 206,
+      "importable": 206,
+      "needsOK": 38,
+      "safe": 168
+    }
+  },
+  "tonyy": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 211,
+      "importable": 211,
+      "needsOK": 33,
+      "safe": 178
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 211,
+      "importable": 211,
+      "needsOK": 37,
+      "safe": 174
     }
   },
   "torsh-reason-gaming": {
@@ -1023,6 +2527,86 @@
       "safe": 178
     }
   },
+  "trigger-team-speedlink": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 208,
+      "importable": 208,
+      "needsOK": 32,
+      "safe": 176
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 208,
+      "importable": 208,
+      "needsOK": 36,
+      "safe": 172
+    }
+  },
+  "tw1cefromhell": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 33,
+      "safe": 174
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 37,
+      "safe": 170
+    }
+  },
+  "ugy": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 31,
+      "safe": 174
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 35,
+      "safe": 170
+    }
+  },
+  "viilee-team-turpo": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 201,
+      "importable": 201,
+      "needsOK": 29,
+      "safe": 172
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 201,
+      "importable": 201,
+      "needsOK": 33,
+      "safe": 168
+    }
+  },
+  "vozer-pandora-esports": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 35,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 210,
+      "importable": 210,
+      "needsOK": 39,
+      "safe": 171
+    }
+  },
   "w-i-w-dnk": {
     "cod2x": {
       "blocked": 0,
@@ -1071,6 +2655,70 @@
       "safe": 167
     }
   },
+  "xullius-20id": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 31,
+      "safe": 174
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 205,
+      "importable": 205,
+      "needsOK": 35,
+      "safe": 170
+    }
+  },
+  "yutox3": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 206,
+      "importable": 206,
+      "needsOK": 29,
+      "safe": 177
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 206,
+      "importable": 206,
+      "needsOK": 33,
+      "safe": 173
+    }
+  },
+  "z1n-team-speedlink": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 32,
+      "safe": 175
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 36,
+      "safe": 171
+    }
+  },
+  "zeberdee": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 206,
+      "importable": 206,
+      "needsOK": 29,
+      "safe": 177
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 206,
+      "importable": 206,
+      "needsOK": 33,
+      "safe": 173
+    }
+  },
   "zebsteer": {
     "cod2x": {
       "blocked": 0,
@@ -1085,6 +2733,38 @@
       "importable": 250,
       "needsOK": 78,
       "safe": 172
+    }
+  },
+  "zem-serious-gaming": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 203,
+      "importable": 203,
+      "needsOK": 33,
+      "safe": 170
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 203,
+      "importable": 203,
+      "needsOK": 37,
+      "safe": 166
+    }
+  },
+  "zylon": {
+    "cod2x": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 37,
+      "safe": 170
+    },
+    "stock": {
+      "blocked": 0,
+      "commands": 207,
+      "importable": 207,
+      "needsOK": 39,
+      "safe": 168
     }
   }
 }

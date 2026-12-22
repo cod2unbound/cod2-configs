@@ -1,0 +1,24 @@
+{
+  "credit": "Roel",
+  "era": "2007",
+  "facts": {
+    "frameCap": "333",
+    "resolution": "1280x1024",
+    "sensitivity": "0.98"
+  },
+  "feel": "Flat textures, standard brightness, 333 fps cap",
+  "platform": "windows",
+  "player": "Roel",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "273 of 478 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, timed key macros, settings of other games, settings the game protects and lines the game can’t read.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/4e2039b80c7ff.html",
+  "story": "From the Digital Mind pack of configs on CFGFactory, where the file carries this name. The year is the one in the pack’s file name. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Classic era"
+  ],
+  "team": "Digital Mind"
+}

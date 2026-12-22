@@ -1,0 +1,23 @@
+{
+  "credit": "gudeLY",
+  "era": "2015 · Original 1.3",
+  "facts": {
+    "frameCap": "250",
+    "resolution": "800x600",
+    "sensitivity": "0.88"
+  },
+  "feel": "Full textures, standard brightness, 250 fps cap",
+  "platform": "windows",
+  "player": "gudeLY",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "574 of 851 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, timed key macros, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/54bee791eb705.html",
+  "story": "Uploaded to CFGFactory as gudeLY’s config in 2015. The year is the one the upload gives in its title, file name or text. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}

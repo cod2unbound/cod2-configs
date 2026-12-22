@@ -1,0 +1,23 @@
+{
+  "credit": "BAMBi",
+  "era": "2015 · Original 1.3",
+  "facts": {
+    "frameCap": "250",
+    "resolution": "1024x768",
+    "sensitivity": "0.7777"
+  },
+  "feel": "Flat textures, standard brightness, 250 fps cap",
+  "platform": "windows",
+  "player": "BAMBi",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "96 of 308 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/550e9ef7c9126.html",
+  "story": "Uploaded to CFGFactory as BAMBi’s config in 2015. The year is the one the upload gives in its title, file name or text. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}

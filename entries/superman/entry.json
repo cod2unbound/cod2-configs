@@ -1,0 +1,23 @@
+{
+  "credit": "SUPERMAN",
+  "era": "2015 · Original 1.3",
+  "facts": {
+    "frameCap": "250",
+    "resolution": "1680x1050",
+    "sensitivity": "1.82857"
+  },
+  "feel": "Flat textures, standard brightness, 250 fps cap",
+  "platform": "windows",
+  "player": "SUPERMAN",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "585 of 866 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, timed key macros, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/5543a9564a254.html",
+  "story": "Uploaded to CFGFactory as SUPERMAN’s config in 2015. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}

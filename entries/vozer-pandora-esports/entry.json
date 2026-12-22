@@ -1,0 +1,24 @@
+{
+  "credit": "vozER",
+  "era": "Uploaded 2011",
+  "facts": {
+    "frameCap": "250",
+    "resolution": "1680x1050",
+    "sensitivity": "2.8"
+  },
+  "feel": "Flat textures, bright picture, 250 fps cap",
+  "platform": "windows",
+  "player": "vozER",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "114 of 324 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/4d87b397dc5a6.html",
+  "story": "From a collection of team configs on CFGFactory, which files this one under pandora eSports. The year is the upload date; the config itself gives none. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Classic era"
+  ],
+  "team": "pandora eSports"
+}

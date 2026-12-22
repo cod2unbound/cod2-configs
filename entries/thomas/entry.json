@@ -1,0 +1,23 @@
+{
+  "credit": "tHOMAS",
+  "era": "2016 · Original 1.3",
+  "facts": {
+    "frameCap": "250",
+    "resolution": "1024x768",
+    "sensitivity": "4.45236"
+  },
+  "feel": "Full textures, bright picture, 250 fps cap",
+  "platform": "windows",
+  "player": "tHOMAS",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "122 of 328 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files, lines that close the game and lines the game can’t read.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/56f48b230469f.html",
+  "story": "Uploaded to CFGFactory as tHOMAS’s config in 2016. The year is the one the upload gives in its title, file name or text. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}

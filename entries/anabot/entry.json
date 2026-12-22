@@ -1,0 +1,23 @@
+{
+  "credit": "anabot",
+  "era": "2012 · Original 1.3",
+  "facts": {
+    "frameCap": "250",
+    "resolution": "1920x1080",
+    "sensitivity": "2.38095"
+  },
+  "feel": "Flat textures, bright picture, 250 fps cap",
+  "platform": "windows",
+  "player": "anabot",
+  "provenance": {
+    "attribution": "self-published",
+    "changes": "86 of 291 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/50d9bf859b9a0.html",
+  "story": "Published on CFGFactory by the player in 2012. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}

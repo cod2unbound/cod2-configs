@@ -1,0 +1,23 @@
+{
+  "credit": "kosmo",
+  "era": "2017 · Original 1.3",
+  "facts": {
+    "frameCap": "250",
+    "resolution": "1600x900",
+    "sensitivity": "0.45"
+  },
+  "feel": "Flat textures, standard brightness, 250 fps cap",
+  "platform": "windows",
+  "player": "kosmo",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "476 of 764 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files, lines that close the game and lines the game can’t read.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/59066e09761db.html",
+  "story": "Uploaded to CFGFactory as kosmo’s config in 2017. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}

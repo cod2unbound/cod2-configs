@@ -1,0 +1,23 @@
+{
+  "credit": "dox",
+  "era": "2016 · Original 1.3",
+  "facts": {
+    "frameCap": "250",
+    "resolution": "1024x768",
+    "sensitivity": "1"
+  },
+  "feel": "Full textures, bright picture, 250 fps cap",
+  "platform": "windows",
+  "player": "dox",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "265 of 475 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files and lines that close the game.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/576e0d29e2689.html",
+  "story": "Uploaded to CFGFactory as dox’s config in 2016. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}

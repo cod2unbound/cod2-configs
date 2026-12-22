@@ -1,0 +1,24 @@
+{
+  "credit": "47",
+  "era": "Uploaded 2011",
+  "facts": {
+    "frameCap": "125",
+    "resolution": "1024x768",
+    "sensitivity": "3"
+  },
+  "feel": "Flat textures, bright picture, 125 fps cap",
+  "platform": "windows",
+  "player": "47",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "83 of 285 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/4d87b397dc5a6.html",
+  "story": "From a collection of team configs on CFGFactory, which files this one under check-six. The year is the upload date; the config itself gives none. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Classic era"
+  ],
+  "team": "check-six"
+}

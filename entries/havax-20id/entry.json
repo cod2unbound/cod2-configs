@@ -1,0 +1,24 @@
+{
+  "credit": "havax",
+  "era": "Uploaded 2011",
+  "facts": {
+    "frameCap": "125",
+    "resolution": "1440x900",
+    "sensitivity": "0.65"
+  },
+  "feel": "Flat textures, bright picture, 125 fps cap",
+  "platform": "windows",
+  "player": "havax",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "435 of 722 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and lines that close the game.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/4d87b397dc5a6.html",
+  "story": "From a collection of team configs on CFGFactory, which files this one under 20id. The year is the upload date; the config itself gives none. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Classic era"
+  ],
+  "team": "20id"
+}

@@ -1,0 +1,23 @@
+{
+  "credit": "TEE",
+  "era": "2021 · Original 1.3",
+  "facts": {
+    "frameCap": "250",
+    "resolution": "800x600",
+    "sensitivity": "1.7"
+  },
+  "feel": "Flat textures, bright picture, 250 fps cap",
+  "platform": "windows",
+  "player": "TEE",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "92 of 299 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/6052ed1c85daf.html",
+  "story": "Uploaded to CFGFactory as TEE’s config in 2021. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}

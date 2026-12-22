@@ -1,0 +1,23 @@
+{
+  "credit": "magu$",
+  "era": "2018 · Original 1.3",
+  "facts": {
+    "frameCap": "250",
+    "resolution": "1360x768",
+    "sensitivity": "2"
+  },
+  "feel": "Full textures, bright picture, 250 fps cap",
+  "platform": "windows",
+  "player": "magu$",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "133 of 347 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files, server addresses and lines the game can’t read.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/5a6c7eb7c3551.html",
+  "story": "Uploaded to CFGFactory as magu$’s config in 2018. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}

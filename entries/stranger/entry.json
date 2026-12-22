@@ -1,0 +1,23 @@
+{
+  "credit": "Stranger",
+  "era": "2013 · Original 1.3",
+  "facts": {
+    "frameCap": "333",
+    "resolution": "1280x1024",
+    "sensitivity": "0.88"
+  },
+  "feel": "Flat textures, standard brightness, 333 fps cap",
+  "platform": "windows",
+  "player": "Stranger",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "584 of 866 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, timed key macros, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/51c0226156a58.html",
+  "story": "Uploaded to CFGFactory as Stranger’s config in 2013. The year is the one the upload gives in its title, file name or text. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}

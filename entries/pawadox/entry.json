@@ -1,0 +1,23 @@
+{
+  "credit": "PAWADOX",
+  "era": "2012 · Original 1.3",
+  "facts": {
+    "frameCap": "250",
+    "resolution": "1280x1024",
+    "sensitivity": "1"
+  },
+  "feel": "Full textures, bright picture, 250 fps cap",
+  "platform": "windows",
+  "player": "PAWADOX",
+  "provenance": {
+    "attribution": "uploaded",
+    "changes": "207 of 418 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, timed key macros, settings of other games and settings the game protects.",
+    "publishedBy": "cfgfactory.com",
+    "retrievedAt": "2026-12-22"
+  },
+  "sourceURL": "https://cfgfactory.com/skins/show/5083ecda8841b.html",
+  "story": "Uploaded to CFGFactory as PAWADOX’s config in 2012. The year is the upload date. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "Modern"
+  ]
+}
