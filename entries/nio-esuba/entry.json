@@ -12,7 +12,7 @@
   "player": "NiO",
   "provenance": {
     "attribution": "listed",
-    "changes": "113 of 334 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files.",
+    "changes": "112 of 334 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files.",
     "publishedBy": "configs.eu",
     "retrievedAt": "2026-10-06"
   },

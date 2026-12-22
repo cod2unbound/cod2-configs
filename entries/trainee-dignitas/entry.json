@@ -11,7 +11,7 @@
   "player": "Trainee",
   "provenance": {
     "attribution": "listed",
-    "changes": "83 of 296 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects and lines the game can’t read.",
+    "changes": "82 of 296 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects and lines the game can’t read.",
     "publishedBy": "configs.eu",
     "retrievedAt": "2026-10-06"
   },

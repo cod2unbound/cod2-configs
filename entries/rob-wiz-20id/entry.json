@@ -1,6 +1,6 @@
 {
   "credit": "rob-wiz",
-  "era": "Uploaded 2011",
+  "era": "Classic era, around 2005 to 2008",
   "facts": {
     "frameCap": "333",
     "resolution": "1280x1024",
@@ -11,12 +11,12 @@
   "player": "rob-wiz",
   "provenance": {
     "attribution": "uploaded",
-    "changes": "140 of 367 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects.",
+    "changes": "139 of 367 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects.",
     "publishedBy": "cfgfactory.com",
     "retrievedAt": "2026-12-22"
   },
   "sourceURL": "https://cfgfactory.com/skins/show/4d87b397dc5a6.html",
-  "story": "From a collection of team configs on CFGFactory, which files this one under 20id. The year is the upload date; the config itself gives none. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "story": "From a collection of team configs on CFGFactory, which files this one under 20id. The collection was uploaded in 2011; the file gives no year. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
   "styleTags": [
     "Classic era"
   ],

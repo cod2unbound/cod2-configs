@@ -11,7 +11,7 @@
   "player": "nb",
   "provenance": {
     "attribution": "listed",
-    "changes": "90 of 291 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read.",
+    "changes": "89 of 291 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read.",
     "publishedBy": "configs.eu",
     "retrievedAt": "2026-10-06"
   },

@@ -11,7 +11,7 @@
   "player": "Bazsey",
   "provenance": {
     "attribution": "self-published",
-    "changes": "576 of 784 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read.",
+    "changes": "575 of 784 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files and lines the game can’t read.",
     "publishedBy": "GitHub",
     "retrievedAt": "2026-10-06"
   },

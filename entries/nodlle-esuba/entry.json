@@ -11,7 +11,7 @@
   "player": "Nodlle",
   "provenance": {
     "attribution": "listed",
-    "changes": "107 of 315 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files.",
+    "changes": "106 of 315 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and scripts that need other files.",
     "publishedBy": "configs.eu",
     "retrievedAt": "2026-10-06"
   },

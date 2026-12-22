@@ -11,7 +11,7 @@
   "player": "kosmo",
   "provenance": {
     "attribution": "uploaded",
-    "changes": "476 of 764 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files, lines that close the game and lines the game can’t read.",
+    "changes": "475 of 764 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects, scripts that need other files, lines that close the game and lines the game can’t read.",
     "publishedBy": "cfgfactory.com",
     "retrievedAt": "2026-12-22"
   },

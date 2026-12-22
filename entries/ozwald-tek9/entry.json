@@ -11,7 +11,7 @@
   "player": "OZWALD",
   "provenance": {
     "attribution": "listed",
-    "changes": "79 of 289 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects and lines that close the game.",
+    "changes": "78 of 289 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server admin commands, server hosting settings, settings of other games, settings the game protects and lines that close the game.",
     "publishedBy": "configs.eu",
     "retrievedAt": "2026-10-06"
   },

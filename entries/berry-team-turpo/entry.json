@@ -1,6 +1,6 @@
 {
   "credit": "berry",
-  "era": "Uploaded 2011",
+  "era": "Classic era, around 2005 to 2008",
   "facts": {
     "frameCap": "250",
     "resolution": "1024x768",
@@ -11,12 +11,12 @@
   "player": "berry",
   "provenance": {
     "attribution": "uploaded",
-    "changes": "90 of 294 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and lines the game can’t read.",
+    "changes": "89 of 294 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games, settings the game protects and lines the game can’t read.",
     "publishedBy": "cfgfactory.com",
     "retrievedAt": "2026-12-22"
   },
   "sourceURL": "https://cfgfactory.com/skins/show/4d87b397dc5a6.html",
-  "story": "From a collection of team configs on CFGFactory, which files this one under Team Turpo. The year is the upload date; the config itself gives none. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "story": "From a collection of team configs on CFGFactory, which files this one under Team Turpo. The collection was uploaded in 2011; the file gives no year. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
   "styleTags": [
     "Classic era"
   ],

@@ -1,6 +1,6 @@
 {
   "credit": "D1ablo",
-  "era": "2007",
+  "era": "Classic era, around 2005 to 2008",
   "facts": {
     "frameCap": "125",
     "resolution": "1280x1024",
@@ -11,12 +11,12 @@
   "player": "D1ablo",
   "provenance": {
     "attribution": "uploaded",
-    "changes": "67 of 271 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects.",
+    "changes": "66 of 271 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects.",
     "publishedBy": "cfgfactory.com",
     "retrievedAt": "2026-12-22"
   },
   "sourceURL": "https://cfgfactory.com/skins/show/4e211d0b9f23d.html",
-  "story": "Uploaded to CFGFactory in 2011. The upload calls it D1ablo’s own config from 2007, from D1ablo’s time in mYm; the year is the one the upload gives. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "story": "Uploaded to CFGFactory in 2011. The upload calls it D1ablo’s own config from 2007, from D1ablo’s time in mYm. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
   "styleTags": [
     "Classic era"
   ],
