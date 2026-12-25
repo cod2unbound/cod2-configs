@@ -1,0 +1,24 @@
+{
+  "credit": "TEST please ignore",
+  "era": "2026 · CoD2x",
+  "facts": {
+    "frameCap": "250",
+    "resolution": "1920x1080",
+    "sensitivity": "5"
+  },
+  "feel": "Full textures, standard brightness, 250 fps cap",
+  "platform": "native",
+  "player": "TEST please ignore",
+  "provenance": {
+    "attribution": "self-published",
+    "changes": "100 of 304 lines were left out: chat lines, passwords and logins, the player’s name, file paths and hardware details, server hosting settings, settings of other games and settings the game protects.",
+    "publishedBy": "CoD2 Unbound",
+    "retrievedAt": "2026-12-25"
+  },
+  "sourceURL": "https://github.com/cod2unbound/cod2-configs/pulls",
+  "story": "Shared by the player from CoD2 Unbound. Sensitivity can’t be compared between players without the mouse’s DPI, which the file doesn’t give.",
+  "styleTags": [
+    "CoD2x era",
+    "High frame rate"
+  ]
+}
